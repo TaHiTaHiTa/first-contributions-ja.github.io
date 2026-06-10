@@ -1,0 +1,7 @@
+# 流体シミュレーターの実行に必要なライブラリ
+#   numpy      : ベクトル化された数値計算（場の更新を高速化）
+#   matplotlib : 速度場・濃度場の可視化、アニメーション(GIF)出力
+#   pillow     : matplotlib の GIF ライター(PillowWriter)用バックエンド
+numpy>=1.24
+matplotlib>=3.7
+pillow>=9.0

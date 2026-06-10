@@ -1,0 +1,5 @@
+# 生成物（実行で再生成される）
+simulation_result.png
+simulation.gif
+__pycache__/
+*.pyc
